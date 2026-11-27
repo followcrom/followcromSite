@@ -8,3 +8,6 @@ robots.txt
 adom_splitter/words_formatter.py
 block_probes.conf
 fc
+
+# json files for domdom audio
+audio/
