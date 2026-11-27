@@ -75,7 +75,6 @@ if (count($errors) === 0):
     endif;
 
     // Send internal contact email
-    $myemail = 'noreply@followcrom.com';
     $to = 'hello@followcrom.com';
     $subject = "Contact Form Submission";
     $body = "Contact form submission - here are the details:\n\n"
@@ -86,8 +85,7 @@ if (count($errors) === 0):
         . "User Agent: {$_SERVER['HTTP_USER_AGENT']}\n"
         . "API Response: {$captchaSuccess->success}\n";
 
-    $headers = "From: followCrom Contact <{$myemail}>\r\n";
-    $headers .= "Reply-To: {$email}\r\n";
+    $headers = "From: {$email}\r\n";
     $headers .= "Content-Type: text/plain; charset=utf-8\r\n";
     $headers .= "X-Mailer: PHP/" . phpversion();
 
